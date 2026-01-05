@@ -7,11 +7,11 @@
 #include <Adafruit_SSD1306.h>
 
 // WiFi credentials
-#define WIFI_SSID "Lorem"
-#define WIFI_PASSWORD "hello_010204"
+#define WIFI_SSID "SSID"
+#define WIFI_PASSWORD "PASSWORD"
 
 // Telegram Bot Token
-#define BOT_TOKEN "8589908122:AAGW5vHeZnJiVppSjErL9jK6X2k71Na_pRk"
+#define BOT_TOKEN "BOT TOKEN"
 
 // DHT11 Sensor
 #define DHTPIN D4        // DHT11 data pin connected to D4
